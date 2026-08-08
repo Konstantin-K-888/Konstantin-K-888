@@ -1,16 +1,26 @@
 ## Hi there 👋
+# コンスタンチン・K 🧑‍💻
 
-<!--
-**Konstantin-K-888/Konstantin-K-888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+はじめまして！**Python** と **C++** を中心に開発を行っています。  
+現在、GitHubでのポートフォリオ作成と、新しいプロジェクトへの参加を模索しています。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ 使用技術
+
+| 言語 | ツール |
+| Python | ? |
+| C++ | ? |
+
+---
+
+## 🚀 プロジェクト
+
+近日公開予定です：
+
+
+---
+
+## 📫 連絡先
+
+- Email: [vatashikk@gmail.com]
